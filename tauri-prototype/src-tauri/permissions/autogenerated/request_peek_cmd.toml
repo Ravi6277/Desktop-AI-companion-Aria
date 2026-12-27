@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-request-peek-cmd"
+description = "Enables the request_peek_cmd command without any pre-configured scope."
+commands.allow = ["request_peek_cmd"]
+
+[[permission]]
+identifier = "deny-request-peek-cmd"
+description = "Denies the request_peek_cmd command without any pre-configured scope."
+commands.deny = ["request_peek_cmd"]

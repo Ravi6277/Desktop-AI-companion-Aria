@@ -1,0 +1,25 @@
+[package]
+name = "aria-tauri"
+version = "0.2.0"
+description = "Aria desktop shell (Tauri v2 + WebView2, Python sidecar)"
+authors = ["Ravi"]
+edition = "2021"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+# tray-icon for the always-visible tray; on_permission_request (mic
+# grant for our localhost origin) needs a recent Tauri 2.x.
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

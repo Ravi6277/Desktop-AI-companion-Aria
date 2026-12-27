@@ -150,9 +150,7 @@ See [BUILD.md](BUILD.md) for packaging details.
 - [ ] Music-synced dancing
 - [ ] Paid-tier upgrades when the project earns
 
-## 🙏 Credits & licences
-
-Architecture was informed by studying ITACHI (MIT), OpenUltron (Apache-2.0), Freefall (MIT), and Mark-LVIII (CC BY-NC — clean-room ideas only, no code/assets copied). WeSpeaker voice model CC BY 4.0, Kokoro Apache-2.0, three.js / three-vrm MIT. Full details in [NOTICE.md](NOTICE.md).
+##  licences
 
 Imported character models keep their own licences — check before redistributing any model.
 
@@ -164,6 +162,6 @@ Code: [MIT](LICENSE). Character models and third-party assets are not covered by
 
 <div align="center">
 
-**Made with 💙 by Ravi Ranjan** · Aria — your desktop companion
+ Aria — your desktop companion
 
 </div>

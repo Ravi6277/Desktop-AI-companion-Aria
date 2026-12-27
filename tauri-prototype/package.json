@@ -1,0 +1,1 @@
+{"description":"Aria desktop shell: Tauri v2 + WebView2, reusing ../static/index.html and ../server.py as a sidecar. No JS build step.","devDependencies":{"@tauri-apps/cli":"^2"},"name":"aria-tauri","private":true,"scripts":{"build":"tauri build","dev":"tauri dev","sidecar":"powershell -ExecutionPolicy Bypass -File scripts/build-sidecar.ps1","tauri":"tauri"},"version":"0.2.0"}

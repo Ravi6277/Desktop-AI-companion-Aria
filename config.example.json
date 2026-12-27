@@ -1,0 +1,21 @@
+{
+  "groq_api_key": "",
+  "fish_api_key": "",
+  "fish_voice_id": "fc322a76973443358965abdb8e602fd1",
+  "elevenlabs_api_key": "",
+  "elevenlabs_voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "voice_engine": "auto",
+  "kokoro_voice": "af_bella",
+  "kokoro_pitch_semitones": 2,
+  "character_name": "Aria",
+  "listening_mode": "always",
+  "wake_word": "",
+  "pc_control": true,
+  "auto_peek": true,
+  "auto_peek_seconds": 90,
+  "quality_mode": "smooth",
+  "fps_cap": 60,
+  "silence_ms": 400,
+  "avatar_source": "default",
+  "avatar_custom_name": ""
+}

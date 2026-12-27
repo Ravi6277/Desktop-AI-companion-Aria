@@ -1,0 +1,6 @@
+kokoro-onnx
+soundfile
+requests
+# overlay only (optional):
+# PySide6
+# PySide6-WebEngine
